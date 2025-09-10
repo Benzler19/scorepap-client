@@ -1,0 +1,1 @@
+export { default as MatchModel} from './match.model'
